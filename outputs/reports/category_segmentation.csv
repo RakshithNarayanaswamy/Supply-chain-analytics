@@ -1,0 +1,51 @@
+Category Name,Total_Orders,Total_Revenue,Total_Profit,Avg_Profit,Loss_Rate,Profit_Margin_%,Loss_Rate_%,Category_Segment
+Accessories,1780,133671.509,16643.52,9.35,0.179,12.45,17.9,Stable Category
+As Seen on  TV!,68,20597.94,714.43,10.506,0.206,3.47,20.6,Review Needed
+Baby ,207,12229.56,1525.03,7.367,0.164,12.47,16.4,Star Category
+Baseball & Softball,632,94057.153,12762.13,20.193,0.168,13.57,16.8,Star Category
+Basketball,67,27099.329,1845.67,27.547,0.164,6.81,16.4,Review Needed
+Books ,405,12587.4,883.01,2.18,0.193,7.02,19.3,Review Needed
+Boxing & MMA,423,85205.411,8641.37,20.429,0.189,10.14,18.9,Stable Category
+CDs ,271,3059.59,383.85,1.416,0.133,12.55,13.3,Star Category
+Cameras ,592,267607.685,30289.8,51.165,0.182,11.32,18.2,Stable Category
+Camping & Hiking,13729,4118425.571,427455.568,31.135,0.189,10.38,18.9,Stable Category
+Cardio Equipment,12487,3694843.197,383011.098,30.673,0.187,10.37,18.7,Stable Category
+Children's Clothing,650,232115.004,27072.02,41.649,0.191,11.66,19.1,Stable Category
+Cleats,24551,4431942.783,494636.92,20.147,0.187,11.16,18.7,Stable Category
+Computers,442,663000.0,69656.81,157.595,0.165,10.51,16.5,Stable Category
+Consumer Electronics,430,108738.402,13140.86,30.56,0.184,12.08,18.4,Stable Category
+Crafts,481,221971.885,25007.21,51.99,0.2,11.27,20.0,Stable Category
+DVDs,483,79395.542,6655.43,13.779,0.211,8.38,21.1,Review Needed
+Electronics,3156,371034.643,40891.38,12.957,0.178,11.02,17.8,Stable Category
+Fishing,17325,6929653.691,756220.767,43.649,0.185,10.91,18.5,Stable Category
+Fitness Accessories,309,35601.441,5258.39,17.017,0.162,14.77,16.2,Star Category
+Garden,484,257768.728,33443.01,69.097,0.169,12.97,16.9,Star Category
+Girls' Apparel,1201,151706.201,17288.57,14.395,0.193,11.4,19.3,Stable Category
+Golf Apparel,441,34969.75,3496.31,7.928,0.2,10.0,20.0,Review Needed
+Golf Bags & Carts,61,10369.39,1810.07,29.673,0.098,17.46,9.8,Star Category
+Golf Balls,1475,77098.159,8342.67,5.656,0.178,10.82,17.8,Stable Category
+Golf Gloves,1070,116695.39,12975.49,12.127,0.168,11.12,16.8,Stable Category
+Golf Shoes,524,107998.0,12406.07,23.676,0.212,11.49,21.2,Stable Category
+Health and Beauty,362,106080.483,9493.63,26.225,0.235,8.95,23.5,High Risk Category
+Hockey,614,48360.73,5397.43,8.791,0.181,11.16,18.1,Stable Category
+Hunting & Shooting,440,56848.42,5980.0,13.591,0.193,10.52,19.3,Stable Category
+Indoor/Outdoor Games,19298,2888993.914,318451.431,16.502,0.187,11.02,18.7,Stable Category
+Kids' Golf Clubs,384,98797.579,9045.84,23.557,0.201,9.16,20.1,Review Needed
+Lacrosse,343,39464.79,4364.29,12.724,0.181,11.06,18.1,Stable Category
+Men's Clothing,208,43856.801,2006.04,9.644,0.24,4.57,24.0,High Risk Category
+Men's Footwear,22246,2891757.662,311902.82,14.021,0.187,10.79,18.7,Stable Category
+Men's Golf Clubs,283,47035.801,5517.99,19.498,0.152,11.73,15.2,Stable Category
+Music,434,113122.097,14436.32,33.263,0.184,12.76,18.4,Stable Category
+Pet Supplies,492,41524.801,3589.26,7.295,0.211,8.64,21.1,Review Needed
+Shop By Sport,10984,1309522.041,129813.96,11.818,0.196,9.91,19.6,Review Needed
+Soccer,138,26477.05,3901.95,28.275,0.174,14.74,17.4,Stable Category
+Sporting Goods,357,117006.75,12518.61,35.066,0.168,10.7,16.8,Stable Category
+Strength Training,111,54895.53,332.31,2.994,0.162,0.61,16.2,Review Needed
+Tennis & Racquet,328,44585.091,5747.98,17.524,0.195,12.89,19.5,Stable Category
+Toys,529,6104.66,900.71,1.703,0.155,14.75,15.5,Star Category
+Trade-In,974,68721.78,7915.37,8.127,0.182,11.52,18.2,Stable Category
+Video Games,838,33310.5,2717.52,3.243,0.216,8.16,21.6,Review Needed
+Water Sports,15540,3113844.685,325146.96,20.923,0.188,10.44,18.8,Stable Category
+Women's Apparel,21035,3147800.0,350421.03,16.659,0.186,11.13,18.6,Stable Category
+Women's Clothing,648,139851.365,19092.66,29.464,0.164,13.65,16.4,Star Category
+Women's Golf Clubs,181,44545.97,5028.64,27.783,0.171,11.29,17.1,Stable Category

@@ -1,0 +1,5 @@
+Shipping Mode,Avg_Scheduled,Avg_Actual,Avg_Delay,Max_Delay,Pct_OnTime
+First Class,1.0,2.0,1.0,1,0.0
+Same Day,0.0,0.48,0.48,1,52.17
+Second Class,2.0,3.99,1.99,4,20.27
+Standard Class,4.0,4.0,-0.0,2,60.23

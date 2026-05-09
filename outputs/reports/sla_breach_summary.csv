@@ -1,0 +1,5 @@
+Shipping Mode,Total_Orders,SLA_Breaches,Breach_Rate,Avg_Overshoot,Breach_Rate_%,Revenue_at_Risk
+First Class,27813,0,0.0,1.0,0.0,0.0
+Same Day,9737,0,0.0,1.0,0.0,0.0
+Second Class,35214,21012,0.597,2.497,59.7,4274603.352675809
+Standard Class,107747,42849,0.398,1.507,39.8,8735579.506874574

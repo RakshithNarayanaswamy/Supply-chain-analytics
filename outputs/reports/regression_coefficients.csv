@@ -1,0 +1,8 @@
+Feature,Coefficient
+Sales,12.738
+Order Item Discount Rate,-1.9099
+Order Item Quantity,0.2561
+Days for shipping (real),-0.2528
+Days for shipment (scheduled),-0.2514
+is_late,-0.236
+shipping_delay,-0.0438

@@ -1,0 +1,5 @@
+Shipping Mode,Total_Orders,Total_Revenue,Total_Profit,Avg_Profit,Late_Rate,Avg_Delay,Profit_Margin_%,Late_Rate_%,Order_Share_%
+First Class,27813,5674153.9382,643126.7807,23.1232,1.0,1.0,11.33,100.0,15.4
+Same Day,9737,1942528.557,203018.4302,20.8502,0.4783,0.4783,10.45,47.8,5.4
+Second Class,35214,7144834.8383,750284.9103,21.3064,0.7973,1.9909,10.5,79.7,19.5
+Standard Class,107747,22020434.5198,2369750.0828,21.9937,0.3977,-0.0041,10.76,39.8,59.7

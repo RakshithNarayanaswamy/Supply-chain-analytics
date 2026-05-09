@@ -1,0 +1,10 @@
+index,Days for shipping (real),Days for shipment (scheduled),shipping_delay,Order Item Discount Rate,Order Item Profit Ratio,Order Item Quantity,Sales,Order Profit Per Order,is_late
+Days for shipping (real),1.0,0.516,0.613,0.001,-0.005,-0.001,0.002,-0.005,0.42
+Days for shipment (scheduled),0.516,1.0,-0.36,0.0,-0.002,-0.003,0.006,-0.0,-0.389
+shipping_delay,0.613,-0.36,1.0,0.002,-0.003,0.002,-0.004,-0.005,0.816
+Order Item Discount Rate,0.001,0.0,0.002,1.0,-0.003,-0.0,0.0,-0.019,0.001
+Order Item Profit Ratio,-0.005,-0.002,-0.003,-0.003,1.0,0.001,-0.002,0.824,-0.003
+Order Item Quantity,-0.001,-0.003,0.002,-0.0,0.001,1.0,0.106,0.016,0.0
+Sales,0.002,0.006,-0.004,0.0,-0.002,0.106,1.0,0.132,-0.004
+Order Profit Per Order,-0.005,-0.0,-0.005,-0.019,0.824,0.016,0.132,1.0,-0.004
+is_late,0.42,-0.389,0.816,0.001,-0.003,0.0,-0.004,-0.004,1.0

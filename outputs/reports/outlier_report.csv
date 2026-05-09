@@ -1,0 +1,9 @@
+Column,Outlier Count,Outlier %,Lower Bound,Upper Bound
+Days for shipping (real),0,0.0,-2.5,9.5
+Days for shipment (scheduled),0,0.0,-1.0,7.0
+Benefit per order,18942,10.49,-79.7,151.5
+Sales per customer,1943,1.08,-110.15,461.93
+Order Item Discount,7537,4.18,-31.48,66.87
+Order Item Profit Ratio,17300,9.58,-0.34,0.78
+Sales,488,0.27,-149.98,569.91
+Order Profit Per Order,18942,10.49,-79.7,151.5

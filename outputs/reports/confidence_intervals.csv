@@ -1,0 +1,5 @@
+Metric,Mean,CI Lower,CI Upper,Margin
+Avg Profit per Order,21.972,21.4902,22.4537,0.4818
+Avg Shipping Delay,0.5658,0.559,0.5727,0.0069
+Avg Sales per Order,203.7657,203.1555,204.3759,0.6102
+Avg Discount Rate,0.1017,0.1013,0.102,0.0003

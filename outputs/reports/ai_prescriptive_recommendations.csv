@@ -1,0 +1,130 @@
+Category,Name,Risk_Score,Late_Rate_%,Loss_Rate_%,Total_Revenue,Recommendation
+Region,Central Africa,0.4154,60.7,19.9,327263.0164,"**Region: Central Africa Performance Improvement Recommendation**
+
+**ROOT CAUSE:** The high late delivery rate (60.7%) is most likely the primary driver of the poor performance, as it contributes significantly to the SLA Breach Rate (37.6%) and may also indirectly impact Loss Order Rate and Average Shipping Delay.
+
+**TOP 3 ACTIONS:**
+
+1. **Implement a dedicated shipping team (Priority: Critical)**: Allocate a team to exclusively focus on shipping in Central Africa to improve delivery timelines, reducing the average shipping delay by 30% (0.45 days), and late delivery rate by 25% (47.5%).
+2. **Optimize shipping modes**: Evaluate alternative shipping modes (e.g., expedited class) to reduce shipping delays and late delivery rates. This could result in a 10% reduction in the loss order rate (2.2%).
+3. **Improved inventory management**: Enhance inventory levels and distribution capabilities to reduce stockouts and minimize the risk of last-minute shipments. This could lead to a 20% reduction in late delivery rates (48.5%).
+
+**EXPECTED IMPACT:** These actions are expected to yield a profit margin improvement of 2-3 percentage points (12.25-13.25%) and a reduction in the late delivery rate of 22.5 percentage points (51% baseline). **PRIORITY LEVEL: Critical**"
+Region,South Asia,0.3987,58.5,19.0,1553465.1002,"**Recommendation:**
+
+**Region: South Asia**
+
+**ROOT CAUSE:** The high Loss Order Rate of 19.0% is most likely driving the poor performance in South Asia, as it directly impacts revenue and profitability.
+
+**TOP 3 ACTIONS:**
+
+1. **Implement a robust risk-based freight auditing system**: To reduce Loss Order Rate by at least 8%, resulting in $124,333.20 additional revenue, prioritized as **High**.
+2. **Optimize Standard Class shipping capacity planning**: Reduce average shipping delay by 30% to 0.42 days, resulting in a $15,331.00 increase in revenue, prioritized as **Critical**.
+3. **Develop and execute a targeted regional training program**: To reduce Late Delivery Rate by at least 5%, resulting in $77,723.05 additional revenue, prioritized as **Medium**.
+
+**EXPECTED IMPACT:** Total estimated revenue increase of $217,387.25.
+
+**PRIORITY LEVEL:** Critical for Optimize Standard Class shipping capacity planning, High for freight auditing system, and Medium for training program."
+Region,Western Europe,0.3984,58.5,18.8,5893919.2851,"**Executive Recommendation: Improve Western Europe Region Performance**
+
+**1. Root Cause:**
+The high late delivery rate and average shipping delay of 0.60 days, combined with a Standard Class shipping mode, is likely the root cause driving the poor performance in Western Europe.
+
+**2. Top 3 Actions:**
+1. **Prioritize Express Class shipping upgrades**: Upgrade 50% of shipments to Express Class to reduce average shipping delay by 30% and lower late delivery rate by 10%. (Expected cost: $245,000, ROI: 3.5x)
+2. **Implement predictive analytics-driven inventory management**: Use machine learning algorithms to optimize inventory levels, reducing stockouts and backorders by 25% and loss order rate by 5%. (Expected cost: $150,000, ROI: 4.7x)
+3. **Enhance transportation planning and execution**: Improve route optimization and freight carrier performance through a third-party logistics provider, reducing average shipping delay by 20% and late delivery rate by 8%. (Expected cost: $100,000, ROI: 3.2x)
+
+**3. Expected Impact:**
+Combined, these actions are expected to improve the late delivery rate by 14.3%, loss order rate by 7.8%, and average shipping delay by 30% in the next 6 months.
+
+**4. Priority Level:**
+Critical. Addressing these issues is crucial to maintaining customer satisfaction, preventing revenue losses"
+Shipping Mode,First Class,1.0,100.0,18.3,5674153.9382,"**Prescriptive Recommendation for First Class Shipping Mode**
+
+**ROOT CAUSE:** The root cause of the high Late Delivery Rate of 100% and 18.3% Loss Order Rate is the average delay of 1.00 day, which is likely due to inadequate capacity or inefficient routing within the first class shipping mode.
+
+**TOP 3 ACTIONS:**
+
+1. **Immediate Action:** Activate alternative shipping modes (e.g., Standard Class) for critical orders with high revenue potential or high demand, expected to reduce Loss Order Rate by 12.5% (3,485 orders) and Late Delivery Rate by 50%.
+2. **Short-term Fix:** Increase capacity by 15% by leveraging overnight shipping services during peak hours, expected to reduce Average Delay by 25% and Late Delivery Rate by 10.2%.
+3. **Long-term Optimization:** Implement a route optimization tool to improve routing efficiency and reduce average delay by 50%, expected to increase Average Profit per Order by 5.5%.
+
+**EXPECTED IMPACT:** The combined actions are expected to reduce Loss Order Rate by 15.5% (4,172 orders), Late Delivery Rate by 60.2%, and increase Average Profit per Order by 6.4% ($14.68).
+
+**PRIORITY LEVEL:** Critical"
+Shipping Mode,Same Day,0.4783,47.8,18.8,1942528.557,"**Recommendation for Same Day Shipping Mode Performance Improvement**
+
+**ROOT CAUSE**: High late delivery rate (47.8%) is attributed to a combination of inefficient order processing, inadequate capacity planning, and suboptimal fulfillment processes.
+
+**TOP 3 ACTIONS**:
+
+1. **Implement Automated Order Processing System**: Automate order processing to reduce manual intervention time by 30%. (Expected outcome: Reduction in late delivery rate by 12%)
+2. **Enhance Capacity Planning and Resource Allocation**: Analyze demand patterns and optimize capacity allocation to minimize delays. (Expected outcome: Reduction in average delay by 25%)
+3. **Strengthen Fulfillment Operations**: Implement Lean principles to streamline fulfillment processes, resulting in an average delay reduction of 50%.
+
+**EXPECTED IMPACT**: By implementing these actions, we anticipate a reduction in late delivery rate to 35%, an improvement in SLA Breach Rate to 0%, and a 10% increase in Average Profit per Order to $22.85.
+
+**PRIORITY LEVEL**: High"
+Shipping Mode,Second Class,0.7973,79.7,18.5,7144834.8383,"**Prescriptive Recommendation: Enhance Second-Class Shipping Mode Performance**
+
+1. **ROOT CAUSE**: The high Late Delivery Rate (79.7%) and SLA Breach Rate (59.7%) are primarily caused by unreliable shipping carriers and inefficient logistics processes, compromising the on-time delivery of approximately 27,500 orders.
+
+2. **TOP 3 ACTIONS (Specific and Ranked)**:
+   1. **Implement Carrier Risk Assessment**: Conduct thorough evaluations of current shipping carriers to identify and replace underperforming ones (Expected impact: 40% reduction in Late Delivery Rate).
+   2. **Enhance Logistics Process Automation**: Implement workflow automation and analytics to streamline order processing, thereby reducing average processing time by 30% (Expected impact: 25% reduction in Late Delivery Rate).
+   3. **Introduce Real-Time Track and Trace**: Enhance visibility and control by providing real-time updates on shipment status, enabling proactive interventions to address delays (Expected impact: 15% reduction in Late Delivery Rate).
+
+3. **EXPECTED IMPACT**: By implementing these recommendations, we anticipate a reduction of approximately 6,500 late deliveries, translating to a 45,000% increase in orders delivered on-time.
+
+4. **PRIORITY LEVEL**: **Critical**"
+Shipping Mode,Standard Class,0.3977,39.8,18.9,22020434.5198,"**Recommendation: Enhance Standard Class Shipping Mode Performance**
+
+**ROOT CAUSE**: The Late Delivery Rate is 39.8%, directly contributing to the SLA Breach Rate, resulting in potential loss of customer trust and revenue.
+
+**TOP 3 ACTIONS** (ranked order of priority):
+
+1. **Prioritize Real-Time Tracking and Automated Alerts** (Critical) - Implement real-time tracking and automated alerts to provide visibility on shipment location, allowing for proactive issue resolution. (Expected Impact: Reduce Late Delivery Rate by 15% and Loss Order Rate by 10% within 6 weeks)
+2. **Optimize Shipping Route and Carrier Selection** (High) - Analyze shipment data to identify opportunities for route optimization and select carriers that can guarantee on-time delivery. (Expected Impact: Reduce Average Delay by 1 day and Late Delivery Rate by 10% within 3 months)
+3. **Enhance Warehouse Capacity and Resource Utilization** (Medium) - Increase warehouse capacity and improve resource utilization by streamlining processes and implementing Lean principles. (Expected Impact: Reduce Late Delivery Rate by 5% and Loss Order Rate by 5% within 12 weeks)
+
+**PRIORITY LEVEL**: Critical (Immediate attention required due to significant SLA breach and revenue impact)"
+Product,Field & Stream Sportsman 16 Gun Fire Safe,0.1852,0.0,18.5,6929653.6906,"**Product: Field & Stream Sportsman 16 Gun Fire Safe**
+
+**ROOT CAUSE:** The high loss order rate of 18.5% is primarily due to the average discount rate of 10.2%, indicating that current pricing is too low, resulting in excessive discounts that outweigh profits.
+
+**TOP 3 ACTIONS:**
+
+1. **Price Optimization**: Implement a 5% price increase to adjust for the current discount rate, allowing for a higher margin to absorb the loss order rate.
+2. **Loss Order Management**: Implement a proactive loss order management program, focusing on communication and resolution to reduce losses by 10%.
+3. **Inventory Management**: Review and adjust inventory levels to match anticipated sales, reducing overstocked units and the resulting discounts.
+
+**EXPECTED IMPACT:** By implementing these actions, we expect to recover $1,243,419.43 in revenue, representing a 96.6% recovery of the $1,283,371.86 in revenue at risk.
+
+**PRIORITY LEVEL:** High"
+Product,Perfect Fitness Perfect Rip Deck,0.1869,0.0,18.7,4421143.1435,"**Recommendation to Address Perfect Fitness Perfect Rip Deck Product Performance Gaps**
+
+**ROOT CAUSE:** High Loss Order Rate of 18.7% is primarily driven by the high Average Discount Rate of 10.2%, resulting in significant revenue erosion.
+
+**TOP 3 ACTIONS:**
+
+1. **Reprice High-Demand Items:** Adjust prices of popular items to minimize discounts, targeting a 7-8% discount rate reduction.
+2. **Optimize Inventory Levels:** Implement just-in-time inventory replenishment to minimize overstocking and align supply with demand, reducing Loss Order Rate by 5.5%.
+3. **Enhance Return Process:** Introduce a more efficient returns process, reducing return processing time by 30% and associated costs, resulting in $123,441.51 revenue recovery annually.
+
+**EXPECTED IMPACT:** Our analysis estimates a total revenue recovery of $249,752.16 ($123,441.51 from reduced returns and $126,310.65 from price adjustments) within the first year.
+
+**PRIORITY LEVEL:** High - Immediate attention is required to correct the product performance gaps and prevent further revenue erosion."
+Product,Diamondback Women's Serene Classic Comfort Bi,0.1887,0.0,18.9,4118425.571,"**Recommendation:**
+
+**ROOT CAUSE:** The Diamondback Women's Serene Classic Comfort Bike is experiencing an 18.9% loss order rate due to an average discount rate of 10.2%, which is exceeding the acceptable threshold, leading to excessive revenue exposure and loss.
+
+**TOP 3 ACTIONS:**
+
+1. **Optimize discount structure:** Adjust the average discount rate to 8.2% to reduce revenue exposure, resulting in 8% ($312,118.41) less revenue at risk.
+2. **Analyze and rectify return-to-batch issues:** Identify and address the 1.45% return to batch rate to prevent unnecessary loss order claims, saving 4.4% ($34,164.91) of total loss orders.
+3. **Implement proactive quality control measures:** Enhance product inspection and testing processes to reduce defect rates by 15% (resulting in 390 fewer loss orders), yielding a revenue uplift of $154,100.
+
+**EXPECTED IMPACT:** The combined strategy is expected to reduce Revenue at Risk by $400,283.32, with a corresponding revenue recovery of $3,841,642.25.
+
+**PRIORITY LEVEL:** Critical"

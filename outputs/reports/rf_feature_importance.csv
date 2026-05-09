@@ -1,0 +1,10 @@
+Feature,Importance
+Late_delivery_risk,0.9714
+Order Profit Per Order,0.0088
+Order Item Profit Ratio,0.0052
+Order Item Discount Rate,0.0037
+Sales,0.0035
+Order Item Product Price,0.003
+order_month,0.0026
+Order Item Quantity,0.001
+order_quarter,0.0008
